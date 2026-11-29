@@ -1,38 +1,39 @@
 {
-  "last_issue_number": 1,
+  "last_issue_number": 8,
   "topics": [
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Washington Eases Iran Oil Sanctions as a Fragile Nuclear Bargain Takes Shape",
-      "region": "Middle East",
+      "date": "2026-11-29",
+      "issue": 8,
+      "title": "Ukraine Says North Korea Has Paused Arms Shipments to Russia",
+      "region": "Northeast Asia",
       "sources": [
-        "https://www.aljazeera.com/news/2026/6/22/us-partially-lifts-iran-oil-sanctions-amid-encouraging-talks",
-        "https://www.cbc.ca/news/world/united-states-iran-oil-sales-peace-deal-9.7244322",
-        "https://tribune.com.pk/story/2614666/us-eases-iran-oil-sanctions-with-60-day-waiver"
+        "https://www.euronews.com/2026/11/27/north-korea-halts-russia-military-aid-over-seoul-row-kyiv-says",
+        "https://kyivpost.com/post/91282",
+        "https://meduza.io/en/feature/2026/11/27/ukrainian-intelligence-says-north-korea-has-stopped-sending-troops-and-missiles-to-russia"
       ]
     },
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Ukraine's Deep Strikes Meet Russia's Grinding Advance in the Donbas",
-      "region": "Eastern Europe",
+      "date": "2026-11-29",
+      "issue": 8,
+      "title": "EU Leaders End a Brussels Summit Without a Budget or Ukraine Funding Deal",
+      "region": "Europe",
       "sources": [
-        "https://www.npr.org/2026/06/18/g-s1-128782/moscow-ukraine-drone-attack-russia-oil-refinery",
-        "https://www.foreignexchanges.news/p/world-roundup-june-23-2026",
-        "https://www.globalsecurity.org/military/world/war/russo-ukraine-2026-06.htm"
+        "https://www.cnbc.com/2026/11/27/eu-budget-2028-2034-deadlock.html",
+        "https://www.theparliamentmagazine.eu/news/article/red-lines-and-no-concessions-eu-budget-summit-ends-in-walkout",
+        "https://www.euronews.com/2026/11/26/eu-summit-leaders-ready-to-spar-over-new-budget-and-ukraine-aid"
       ]
     },
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Sudan's Army Pushes Into Blue Nile as the War Widens Toward Ethiopia",
-      "region": "Africa / Global South",
+      "date": "2026-11-29",
+      "issue": 8,
+      "title": "Uganda Announces a Troop Withdrawal From an Eastern Congo Town",
+      "region": "Central Africa / Global South",
       "sources": [
-        "https://sudantribune.com/article/315409",
-        "https://www.aa.com.tr/en/africa/sudanese-army-says-it-repelled-rsf-attack-in-blue-nile-state/3823657",
-        "https://en.wikipedia.org/wiki/2026_Blue_Nile_campaign"
+        "https://english.news.cn/20261127/7f522dcc095743c0a60649dba7db09fc/c.html",
+        "https://www.yahoo.com/news/world/articles/uganda-withdraw-troops-dr-congo-103936497.html",
+        "https://dailyexpress.co.ug/2026/11/27/updf-withdraw-lubero-operation-shujja-muhoozi/"
       ]
     }
-  ]
+  ],
+  "_notes": "Entries older than 30 days are dropped on each run. Issue #1 topics (2026-06-24) were dropped on 2026-11-29. State had been stale (tracked only issue #1), but the live publication had published through issue #7 (2026-08-17); issue numbering was corrected to resume at #8."
 }

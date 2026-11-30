@@ -1,38 +1,38 @@
 {
-  "last_issue_number": 1,
+  "last_issue_number": 8,
   "topics": [
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Washington Eases Iran Oil Sanctions as a Fragile Nuclear Bargain Takes Shape",
-      "region": "Middle East",
-      "sources": [
-        "https://www.aljazeera.com/news/2026/6/22/us-partially-lifts-iran-oil-sanctions-amid-encouraging-talks",
-        "https://www.cbc.ca/news/world/united-states-iran-oil-sales-peace-deal-9.7244322",
-        "https://tribune.com.pk/story/2614666/us-eases-iran-oil-sanctions-with-60-day-waiver"
-      ]
-    },
-    {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Ukraine's Deep Strikes Meet Russia's Grinding Advance in the Donbas",
+      "date": "2026-11-30",
+      "issue": 8,
+      "title": "Zelensky Signals Ukraine Will Accept a Ceasefire Along the Current Front Line",
       "region": "Eastern Europe",
       "sources": [
-        "https://www.npr.org/2026/06/18/g-s1-128782/moscow-ukraine-drone-attack-russia-oil-refinery",
-        "https://www.foreignexchanges.news/p/world-roundup-june-23-2026",
-        "https://www.globalsecurity.org/military/world/war/russo-ukraine-2026-06.htm"
+        "https://www.aa.com.tr/en/world/zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line/4141880",
+        "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
       ]
     },
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Sudan's Army Pushes Into Blue Nile as the War Widens Toward Ethiopia",
-      "region": "Africa / Global South",
+      "date": "2026-11-30",
+      "issue": 8,
+      "title": "Israel Approves a First Pilot Deployment of the Gaza Stabilization Force",
+      "region": "Middle East",
       "sources": [
-        "https://sudantribune.com/article/315409",
-        "https://www.aa.com.tr/en/africa/sudanese-army-says-it-repelled-rsf-attack-in-blue-nile-state/3823657",
-        "https://en.wikipedia.org/wiki/2026_Blue_Nile_campaign"
+        "https://www.timesofisrael.com/israel-approves-initial-deployment-of-international-force-in-gaza-after-us-pressure/",
+        "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force",
+        "https://www.arabnews.com/middle-east/israel-approves-pilot-deployment-of-gaza-stabilization-force-3014525"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "issue": 8,
+      "title": "Kim Jong Un Will Make a State Visit to China as Beijing and Pyongyang Draw Closer",
+      "region": "East Asia",
+      "sources": [
+        "https://www.cnn.com/2026/11/29/asia/xi-jinping-invites-north-koreas-kim-jong-un-to-visit-intl-hnk",
+        "https://www.koreaherald.com/article/10954186",
+        "https://www.rte.ie/news/world/2026/1130/1601090-north-korea-china-visit/"
       ]
     }
-  ]
+  ],
+  "notes": "Issue numbering: last PUBLISHED issue was #7 (2026-08-17); numerous daily drafts were created Aug-Nov but never published, so the next published issue is #8. State had been stuck at issue #1 since 2026-06-24, indicating cross-run memory was not persisting. June topics dropped per 30-day rule."
 }

@@ -3,11 +3,42 @@
     {
       "date": "2026-06-24",
       "issue": 1,
-      "note": "No prior real newsletter issue to grade. The only published post is a placeholder titled 'New post' (post_a6a02adf-dbc2-4b32-821f-74a7845965c0, published 2026-05-31), sent to a single test recipient. Publication baseline at run time: 14 active subscribers, +2 net new in the last 7 days, aggregate open/click rate 0.0% (no real campaign sent yet), earnings $2.24 (last 7 days). Use this as the baseline for grading issue #1 on the next run.",
+      "note": "No prior real newsletter issue to grade. Baseline at run time: 14 active subscribers, +2 net new in the last 7 days, aggregate open/click rate 0.0% (no real campaign sent yet), earnings $2.24 (last 7 days).",
       "subscribers_active": 14,
       "net_new_subscribers_7d": 2,
       "open_rate_7d": 0.0,
       "click_rate_7d": 0.0
+    },
+    {
+      "date": "2026-12-01",
+      "graded_issue": 7,
+      "graded_post_id": "post_178199d6-8943-47a0-bccb-b38b778953f8",
+      "graded_issue_sent_date": "2026-08-17",
+      "note": "First run since 2026-08-17; state had not been updated since issue 1. Graded the most recent published issue (#7, Putin's Kuril visit / Mecca pact / C919). Issue 7 ran two real ads: Finance Advisors (financeadvisors.com) and 1440. No sends have gone out in the last 7 days, so publication-level 7-day engagement and growth are flat and earnings are $0.",
+      "issue7_email": {
+        "total_sent": 13,
+        "total_delivered": 13,
+        "delivery_rate": 100,
+        "open_rate": 30.77,
+        "unique_opens": 4,
+        "click_rate_raw": 50,
+        "click_rate_verified": 25,
+        "unique_clickers_raw": 2,
+        "unique_clickers_verified": 1,
+        "unsubscribe_rate": 7.69,
+        "total_unsubscribes": 1,
+        "spam_reported": 0,
+        "web_views": 0
+      },
+      "publication_last_7_days": {
+        "active_subscribers": 12,
+        "new_subscribers": 0,
+        "churned_subscribers": 0,
+        "net_subscribers": 0,
+        "open_rate": 0.0,
+        "click_rate": 0.0,
+        "earnings": "$0.00"
+      }
     }
   ],
   "ad_slots": [
@@ -17,13 +48,10 @@
       "slot": 1,
       "type": "real",
       "advertiser": "I Hate It Here",
-      "ad_headline": "The free newsletter making HR less lonely",
       "offer_id_at_placement": "71499732",
       "advertisement_id": "d5d338ed-6033-47c1-987a-0d6cf13d855e",
       "payout_model": "cpc",
-      "payout_per_click_cents": 131,
-      "creative_kind": "primary",
-      "send_by": "2026-06-29T07:09:42Z"
+      "payout_per_click_cents": 131
     },
     {
       "date": "2026-06-24",
@@ -38,6 +66,45 @@
       "slot": 3,
       "type": "placeholder",
       "advertiser": "none"
+    },
+    {
+      "date": "2026-12-01",
+      "issue": 8,
+      "slot": 1,
+      "type": "placeholder",
+      "advertiser": "none",
+      "reason": "No placeable ad available at build time. See note below."
+    },
+    {
+      "date": "2026-12-01",
+      "issue": 8,
+      "slot": 2,
+      "type": "placeholder",
+      "advertiser": "none",
+      "reason": "No placeable ad available at build time. See note below."
+    },
+    {
+      "date": "2026-12-01",
+      "issue": 8,
+      "slot": 3,
+      "type": "placeholder",
+      "advertiser": "none",
+      "reason": "No placeable ad available at build time. See note below."
+    }
+  ],
+  "ad_notes": [
+    {
+      "date": "2026-12-01",
+      "issue": 8,
+      "note": "No direct sponsorship agreements were waiting. list_ad_offers returned six CPC offers, all send_by 2026-12-06 (valid past the 2026-12-01T16:00Z target send): Particle for Men 187c, Morning Brew 187c, The Rundown AI 150c, Superhuman AI 150c, The Deep View 138c, Angelinos Coffee 105c. However, every attempt to place a fresh offer failed: forcing data-advertisement-kind=primary returned 'no primary slot available', and omitting the kind returned 'can not accept any more opportunities' (the publication's ad-network accept cap is reached). The only non-expired already-accepted opportunities (HubSpot for Startups 206c x2, Particle for Men 187c, all send_by Dec 3-4) are each 'already placed in another post' (likely upcoming scheduled sends), so none could be embedded. Per the spec, all three slots were rendered as labeled placeholders rather than forcing in anything expired or unavailable. A human with ad-network access should check the beehiiv UI: the accept cap may need raising, or ads can be added in the editor if offers free up before send.",
+      "candidate_offers_seen": [
+        {"advertiser": "Particle for Men", "payout_per_click_cents": 187},
+        {"advertiser": "Morning Brew", "payout_per_click_cents": 187},
+        {"advertiser": "The Rundown AI", "payout_per_click_cents": 150},
+        {"advertiser": "Superhuman AI", "payout_per_click_cents": 150},
+        {"advertiser": "The Deep View", "payout_per_click_cents": 138},
+        {"advertiser": "Angelinos Coffee", "payout_per_click_cents": 105}
+      ]
     }
   ]
 }

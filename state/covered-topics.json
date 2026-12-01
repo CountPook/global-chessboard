@@ -1,37 +1,38 @@
 {
-  "last_issue_number": 1,
+  "last_issue_number": 8,
+  "note": "Issue numbering reconciled on 2026-12-01. The state file had stalled at issue 1 (2026-06-24), but beehiiv shows a continuous published run through issue 7 (2026-08-17): Jun 24 #1, Jun 26 #2, Jun 28 #3, Aug 14 #4, Aug 15 #5, Aug 16 #6, Aug 17 #7. Today's draft is therefore issue 8. Pre-30-day topic entries were pruned.",
   "topics": [
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Washington Eases Iran Oil Sanctions as a Fragile Nuclear Bargain Takes Shape",
-      "region": "Middle East",
+      "date": "2026-12-01",
+      "issue": 8,
+      "title": "Kim Jong Un Makes His First State Visit to China Since 1982",
+      "region": "Northeast Asia / East Asia",
       "sources": [
-        "https://www.aljazeera.com/news/2026/6/22/us-partially-lifts-iran-oil-sanctions-amid-encouraging-talks",
-        "https://www.cbc.ca/news/world/united-states-iran-oil-sales-peace-deal-9.7244322",
-        "https://tribune.com.pk/story/2614666/us-eases-iran-oil-sanctions-with-60-day-waiver"
+        "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+        "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/kim-xi-hold-talks-in-beijing-on-1st-state-visit",
+        "https://en.sedaily.com/politics/2026/12/01/kim-jong-un-begins-first-state-visit-to-china-summit-set"
       ]
     },
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Ukraine's Deep Strikes Meet Russia's Grinding Advance in the Donbas",
-      "region": "Eastern Europe",
+      "date": "2026-12-01",
+      "issue": 8,
+      "title": "Ukraine Pushes to Pin Down Concrete Western Security Guarantees",
+      "region": "Europe / Russia-Ukraine",
       "sources": [
-        "https://www.npr.org/2026/06/18/g-s1-128782/moscow-ukraine-drone-attack-russia-oil-refinery",
-        "https://www.foreignexchanges.news/p/world-roundup-june-23-2026",
-        "https://www.globalsecurity.org/military/world/war/russo-ukraine-2026-06.htm"
+        "https://kyivindependent.com/security-guarantees-taking-on-a-more-concrete-form-zelensky-says-following-talks-with-top-nato-official/",
+        "https://www.aljazeera.com/news/2026/11/17/ukraine-holds-peace-talks-with-us-europe-as-conflict-escalates",
+        "https://www.nbcnews.com/world/ukraine/ukraine-peace-talks-russia-putin-donbas-security-guarantees-rcna249448"
       ]
     },
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Sudan's Army Pushes Into Blue Nile as the War Widens Toward Ethiopia",
-      "region": "Africa / Global South",
+      "date": "2026-12-01",
+      "issue": 8,
+      "title": "Congo Halts All Cobalt Exports and Shakes the Battery Metal Market",
+      "region": "Africa / Global South / Economics",
       "sources": [
-        "https://sudantribune.com/article/315409",
-        "https://www.aa.com.tr/en/africa/sudanese-army-says-it-repelled-rsf-attack-in-blue-nile-state/3823657",
-        "https://en.wikipedia.org/wiki/2026_Blue_Nile_campaign"
+        "https://www.northernminer.com/news/cobalt-jumps-33-ahead-of-congo-export-ban/1003898316/",
+        "https://www.ecofinagency.com/news-industry/2711-61228-cobalt-prices-jump-32-in-a-week-ahead-of-indefinite-drc-export-ban",
+        "https://www.okayafrica.com/today-in-africa-nov-30-2026-dr-congo-bans-all-cobalt-exports-to-prop-up-global-prices-dangote-refinery-raises-205-billion-in-africas-biggest-ipo/1442408"
       ]
     }
   ]

@@ -8,6 +8,24 @@
       "net_new_subscribers_7d": 2,
       "open_rate_7d": 0.0,
       "click_rate_7d": 0.0
+    },
+    {
+      "date": "2026-12-02",
+      "issue_graded": 7,
+      "graded_post_id": "post_178199d6-8943-47a0-bccb-b38b778953f8",
+      "graded_post_title": "Putin's Kuril Islands Visit, the Mecca Defense Pact, and China's C919 Goes Global",
+      "graded_post_scheduled_at": "2026-08-17",
+      "note": "State had drifted: covered-topics.json recorded only issue #1, but the publication actually published real issues through #7. Graded the newest published post (issue #7, 2026-08-17) as 'yesterday's' issue. It reached 13 recipients, 100% delivery, 30.77% open rate (4 unique opens), 25% verified click rate (1 verified click, 2 unique raw clicks), 1 unsubscribe (7.69%), 0 spam, 0 bounces, 0 web views. Engagement is modest but typical for a very small list; the 7.69% unsubscribe rate is a single reader on a ~13-person base. No campaign has been sent since August, so the publication shows zero activity in the trailing 7 days and the active-subscriber count has drifted down from 14 (June) to 12. Priority is list growth and a consistent send cadence.",
+      "graded_email_sent": 13,
+      "graded_delivery_rate": 100,
+      "graded_open_rate": 30.77,
+      "graded_click_rate_verified": 25,
+      "graded_unsubscribe_rate": 7.69,
+      "subscribers_active": 12,
+      "net_new_subscribers_7d": 0,
+      "open_rate_7d": 0.0,
+      "click_rate_7d": 0.0,
+      "earnings_7d": "$0.00"
     }
   ],
   "ad_slots": [
@@ -38,6 +56,37 @@
       "slot": 3,
       "type": "placeholder",
       "advertiser": "none"
+    },
+    {
+      "date": "2026-12-02",
+      "issue": 8,
+      "slot": 1,
+      "type": "real",
+      "advertiser": "1440 Media",
+      "ad_headline": "Turn off the noise. Read 1440.",
+      "offer_id_at_placement": "205635799",
+      "advertisement_id": "c877d482-6b83-4215-b672-1a301044769b",
+      "payout_model": "cpc",
+      "payout_per_click_cents": 206,
+      "creative_kind": "server_selected",
+      "send_by": "2026-12-07T10:28:47Z"
+    },
+    {
+      "date": "2026-12-02",
+      "issue": 8,
+      "slot": 2,
+      "type": "placeholder",
+      "advertiser": "none",
+      "note": "Morning Brew (CPC 187c) and Particle for Men (CPC 187c) were both available and would have filled slots 2 and 3, but the beehiiv ad network rejected any additional placements with 'can not accept any more opportunities'. This publication currently accepts only ONE ad-network opportunity per post. Slot left as placeholder."
+    },
+    {
+      "date": "2026-12-02",
+      "issue": 8,
+      "slot": 3,
+      "type": "placeholder",
+      "advertiser": "none",
+      "note": "Left as placeholder due to the single-opportunity ad-network cap described in slot 2."
     }
-  ]
+  ],
+  "ad_network_notes": "As of 2026-12-02 the beehiiv ad network allows this publication to accept only one ad opportunity per post. Placing a second returns 'can not accept any more opportunities'. Rank offers by payout and place the single best one; leave remaining slots as placeholders until the cap lifts. Offer IDs from list_ad_offers rotate between calls, so always re-list immediately before placing and use the fresh ID. Placing an ad with data-advertisement-kind='primary' can fail ('No primary ad slot available') for some advertisers; omit data-advertisement-kind to let the server pick an available creative."
 }

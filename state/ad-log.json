@@ -8,6 +8,19 @@
       "net_new_subscribers_7d": 2,
       "open_rate_7d": 0.0,
       "click_rate_7d": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "issue": 8,
+      "note": "Grading the most recent published issue, Issue #7 (post_178199d6, 'Putin's Kuril Islands Visit, the Mecca Defense Pact, and China's C919 Goes Global', published 2026-08-17). Note the publication has been dormant since 2026-08-17; this is the first run since. State file had only recorded issue #1, but beehiiv shows issues #1 through #7 were published Jun-Aug 2026. Issue #7 email stats: 13 sent, 13 delivered (100% delivery), open rate 30.77% (4 unique opens), raw click rate 50% / verified click rate 25% (2 unique raw clicks, 1 verified), unsubscribe rate 7.69% (1 unsubscribe), 0 bounces, 0 spam, 0 web views. Current publication baseline (last 7 days, America/Los_Angeles): 12 active subscribers (down from 14 in June), 0 net new, 0 churned, open/click 0%, earnings $0.00. Takeaway: healthy open rate for a tiny list but a single unsubscribe is a large percentage at this scale; subscriber growth is flat-to-declining and the list needs reactivation after the publishing gap. No realized CTR by advertiser available in this log to blend into today's ad ranking, so today's ads were ranked purely by payout-per-click.",
+      "subscribers_active": 12,
+      "net_new_subscribers_7d": 0,
+      "churned_subscribers_7d": 0,
+      "open_rate_7d": 0.0,
+      "click_rate_7d": 0.0,
+      "graded_issue_7_open_rate": 30.77,
+      "graded_issue_7_verified_click_rate": 25.0,
+      "graded_issue_7_unsubscribe_rate": 7.69
     }
   ],
   "ad_slots": [
@@ -38,6 +51,48 @@
       "slot": 3,
       "type": "placeholder",
       "advertiser": "none"
+    },
+    {
+      "date": "2026-12-03",
+      "issue": 8,
+      "slot": 1,
+      "type": "real",
+      "advertiser": "1440 Media",
+      "ad_headline": "Ready to break up with cable news?",
+      "offer_id_at_placement": "206595085",
+      "advertisement_id": "e1f168fc-f8a2-418d-bf57-30f0f012d266",
+      "payout_model": "cpc",
+      "payout_per_click_cents": 206,
+      "creative_kind": "primary",
+      "send_by": "2026-12-08T10:23:34Z"
+    },
+    {
+      "date": "2026-12-03",
+      "issue": 8,
+      "slot": 2,
+      "type": "real",
+      "advertiser": "Katusa Research",
+      "ad_headline": "Gold at $10,000? Here's the math.",
+      "offer_id_at_placement": "206595083",
+      "advertisement_id": "6fe7eea5-81a8-4599-aa0e-af2c63f890b8",
+      "payout_model": "cpc",
+      "payout_per_click_cents": 187,
+      "creative_kind": "secondary",
+      "send_by": "2026-12-08T10:23:34Z"
+    },
+    {
+      "date": "2026-12-03",
+      "issue": 8,
+      "slot": 3,
+      "type": "real",
+      "advertiser": "Morning Brew",
+      "ad_headline": "If you want to sound smarter without doing more...",
+      "offer_id_at_placement": "206595084",
+      "advertisement_id": "255d87b1-5cc8-48a7-b6b3-d439a4f5f080",
+      "payout_model": "cpc",
+      "payout_per_click_cents": 187,
+      "creative_kind": "secondary",
+      "send_by": "2026-12-08T10:23:35Z"
     }
   ]
 }

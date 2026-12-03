@@ -1,37 +1,38 @@
 {
-  "last_issue_number": 1,
+  "last_issue_number": 8,
+  "notes": "Issue numbering reconciled on 2026-12-03. State file previously recorded last_issue_number=1, but beehiiv shows issues published through Issue #7 (post_178199d6, 2026-08-17). Resumed the reader-facing sequence at #8 to stay consistent with what subscribers last saw. Prior June topics dropped (older than 30 days).",
   "topics": [
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Washington Eases Iran Oil Sanctions as a Fragile Nuclear Bargain Takes Shape",
-      "region": "Middle East",
+      "date": "2026-12-03",
+      "issue": 8,
+      "title": "Washington's Economic Blockade of Iran Reaches Its Hundredth Day",
+      "region": "Middle East / Economics",
       "sources": [
-        "https://www.aljazeera.com/news/2026/6/22/us-partially-lifts-iran-oil-sanctions-amid-encouraging-talks",
-        "https://www.cbc.ca/news/world/united-states-iran-oil-sales-peace-deal-9.7244322",
-        "https://tribune.com.pk/story/2614666/us-eases-iran-oil-sanctions-with-60-day-waiver"
+        "https://www.axios.com/2026/10/30/iran-war-bessent-treasury-report-sanctions",
+        "https://www.foxbusiness.com/economy/dominoes-falling-iranian-regime-operation-economic-outcast-hits-100-day-mark-treasury-says",
+        "https://www.aninews.in/news/world/us/us-treasury-chief-scott-bessent-hails-op-economic-outcast-as-unequivocal-success-on-100th-day20261203100307/"
       ]
     },
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Ukraine's Deep Strikes Meet Russia's Grinding Advance in the Donbas",
-      "region": "Eastern Europe",
+      "date": "2026-12-03",
+      "issue": 8,
+      "title": "China Flies Combat Readiness Patrols Over the East China Sea as Friction With Japan Climbs",
+      "region": "Indo-Pacific",
       "sources": [
-        "https://www.npr.org/2026/06/18/g-s1-128782/moscow-ukraine-drone-attack-russia-oil-refinery",
-        "https://www.foreignexchanges.news/p/world-roundup-june-23-2026",
-        "https://www.globalsecurity.org/military/world/war/russo-ukraine-2026-06.htm"
+        "https://www.nbcnews.com/news/world/china-coast-guard-senkaku-japan-tensions-rcna244170",
+        "https://japantoday.com/category/politics/japan-says-it-will-stay-alert-after-china-cites-'provocations'-for-air-patrols",
+        "https://www.cfr.org/blog/crises-may-now-drive-japans-relations-china"
       ]
     },
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Sudan's Army Pushes Into Blue Nile as the War Widens Toward Ethiopia",
-      "region": "Africa / Global South",
+      "date": "2026-12-03",
+      "issue": 8,
+      "title": "Trump Says Turkey Will Give Up Its Russian Missile Systems to Unlock an F-35 Deal",
+      "region": "Turkey / NATO",
       "sources": [
-        "https://sudantribune.com/article/315409",
-        "https://www.aa.com.tr/en/africa/sudanese-army-says-it-repelled-rsf-attack-in-blue-nile-state/3823657",
-        "https://en.wikipedia.org/wiki/2026_Blue_Nile_campaign"
+        "https://www.usnews.com/news/world/articles/2026-12-01/trump-says-turkey-has-agreed-to-get-rid-of-russian-missile-defense-systems",
+        "https://thehill.com/newsletters/defense-national-security/6252897-trump-says-turkey-will-give-up-russian-missile-system/",
+        "https://www.sofx.com/trump-says-turkey-agreed-to-shed-s-400s-for-f-35s-though-law-requires-certification/"
       ]
     }
   ]

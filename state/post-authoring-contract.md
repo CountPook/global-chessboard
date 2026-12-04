@@ -1,6 +1,6 @@
 # Cached beehiiv authoring contract (pub_995eb47b-b524-4e27-b1ea-daf929e01bd5)
 
-Cached 2026-06-24 from learn_post_authoring. Re-fetch if beehiiv behavior changes.
+Cached 2026-06-24 from learn_post_authoring; re-verified 2026-12-04 (unchanged). Re-fetch if beehiiv behavior changes.
 
 ## Key facts for building issues
 

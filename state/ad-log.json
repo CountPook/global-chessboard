@@ -8,6 +8,24 @@
       "net_new_subscribers_7d": 2,
       "open_rate_7d": 0.0,
       "click_rate_7d": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "issue": 2,
+      "graded_post_id": "post_178199d6-8943-47a0-bccb-b38b778953f8",
+      "graded_post_title": "Putin's Kuril Islands Visit, the Mecca Defense Pact, and China's C919 Goes Global",
+      "graded_post_published": "2026-08-17",
+      "note": "The newest PUBLISHED post is from 2026-08-17; no issue has been SENT since. Instead, a backlog of unsent daily drafts has piled up (one created almost every day from at least 2026-11-24 through 2026-12-03). The state memory was never updated across those runs, so issue numbering restarted from the stored value (1 -> 2). Graded the 2026-08-17 issue as the most recent real send. Email: 13 delivered, 100% delivery, 30.77% open rate (4 unique opens), 50% raw click rate / 25% verified (roughly 1-2 unique clicks), 1 unsubscribe (7.69% of 13), 0 spam, 0 bounces, 0 web views. Takeaway: open rate was healthy for a tiny list, click engagement modest, and a single unsubscribe reads large only because the list is small. The real problem is distribution, not content: issues are being drafted but not scheduled or sent, and the list has slipped from 14 to 12 with 0 activity in the last 7 days.",
+      "subscribers_active": 12,
+      "net_new_subscribers_7d": 0,
+      "churned_subscribers_7d": 0,
+      "open_rate_7d": 0.0,
+      "click_rate_7d": 0.0,
+      "earnings_7d": "$0.00",
+      "graded_post_open_rate": 30.77,
+      "graded_post_click_rate_raw": 50.0,
+      "graded_post_click_rate_verified": 25.0,
+      "graded_post_unsubscribe_rate": 7.69
     }
   ],
   "ad_slots": [
@@ -35,6 +53,28 @@
     {
       "date": "2026-06-24",
       "issue": 1,
+      "slot": 3,
+      "type": "placeholder",
+      "advertiser": "none"
+    },
+    {
+      "date": "2026-12-04",
+      "issue": 2,
+      "slot": 1,
+      "type": "placeholder",
+      "advertiser": "none",
+      "note": "No direct sponsorships waiting. 14 ad-network offers were available and valid (all send_by 2026-12-09, after today's 2026-12-04 16:00Z target). Top of the CPC ranking: Roku 375c, Upside 225c, CBDistillery 225c, HubSpot 206c. Attempting to accept any new offer was rejected: 'can not accept any more opportunities'. The publication already has 5 accepted opportunities (1440 Media x2, Morning Brew, Katusa Research, HubSpot) and they are already placed in prior unsent drafts, so none could be reused either (1440 Media returned 'already placed in another post'). All three slots fell back to placeholder blocks."
+    },
+    {
+      "date": "2026-12-04",
+      "issue": 2,
+      "slot": 2,
+      "type": "placeholder",
+      "advertiser": "none"
+    },
+    {
+      "date": "2026-12-04",
+      "issue": 2,
       "slot": 3,
       "type": "placeholder",
       "advertiser": "none"

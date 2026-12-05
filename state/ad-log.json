@@ -3,11 +3,41 @@
     {
       "date": "2026-06-24",
       "issue": 1,
-      "note": "No prior real newsletter issue to grade. The only published post is a placeholder titled 'New post' (post_a6a02adf-dbc2-4b32-821f-74a7845965c0, published 2026-05-31), sent to a single test recipient. Publication baseline at run time: 14 active subscribers, +2 net new in the last 7 days, aggregate open/click rate 0.0% (no real campaign sent yet), earnings $2.24 (last 7 days). Use this as the baseline for grading issue #1 on the next run.",
+      "note": "No prior real newsletter issue to grade. The only published post was a placeholder 'New post' sent to a single test recipient. Baseline at run time: 14 active subscribers, +2 net new in 7 days, 0.0% open/click (no real campaign yet), earnings $2.24 (7 days).",
       "subscribers_active": 14,
       "net_new_subscribers_7d": 2,
       "open_rate_7d": 0.0,
       "click_rate_7d": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "issue_graded": 7,
+      "graded_post_id": "post_178199d6-8943-47a0-bccb-b38b778953f8",
+      "graded_post_title": "Putin's Kuril Islands Visit, the Mecca Defense Pact, and China's C919 Goes Global",
+      "graded_post_published_at": "2026-08-17",
+      "note": "Most recent PUBLISHED issue was #7 (2026-08-17), not issue #1; the prior state file undercounted. Publication has been dormant on the publishing side since mid-August even though a draft is auto-created nearly every day. Issue #7 email: 13 delivered (100% delivery), 30.77% open (4 unique opens), 50% raw CTR / 25% verified (2 unique raw clicks, 1 verified), 1 unsubscribe (7.69%), 0 spam, 0 web views. Current publication baseline (last 7 days, America/Los_Angeles): 12 active subscribers, 0 new, 0 churned, 0.0% open/click, earnings $0.00.",
+      "graded_email": {
+        "total_delivered": 13,
+        "delivery_rate": 100,
+        "open_rate": 30.77,
+        "unique_opens": 4,
+        "click_rate_raw": 50,
+        "click_rate_verified": 25,
+        "unique_clicks_raw": 2,
+        "unique_clicks_verified": 1,
+        "unsubscribe_rate": 7.69,
+        "unsubscribes": 1,
+        "spam_reports": 0,
+        "web_views": 0
+      },
+      "publication_baseline": {
+        "subscribers_active": 12,
+        "net_new_subscribers_7d": 0,
+        "churned_7d": 0,
+        "open_rate_7d": 0.0,
+        "click_rate_7d": 0.0,
+        "earnings_7d": "$0.00"
+      }
     }
   ],
   "ad_slots": [
@@ -25,19 +55,31 @@
       "creative_kind": "primary",
       "send_by": "2026-06-29T07:09:42Z"
     },
+    { "date": "2026-06-24", "issue": 1, "slot": 2, "type": "placeholder", "advertiser": "none" },
+    { "date": "2026-06-24", "issue": 1, "slot": 3, "type": "placeholder", "advertiser": "none" },
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "slot": 2,
+      "date": "2026-12-05",
+      "issue": 8,
+      "slot": 1,
       "type": "placeholder",
-      "advertiser": "none"
+      "advertiser": "none",
+      "note": "Ranked ad offers were available (Roku 375c cpc, Wispr Flow 300c, SABRE 262c, all send_by 2026-12-10, none expired before today's 16:00Z send). Placement FAILED: beehiiv ad network returned 'can not accept any more opportunities' for this publication, even for a single new offer. Root cause appears to be the backlog of unpublished daily drafts (23 accepted opportunities outstanding, incl. Dec 2/3 ones not yet sent) exhausting the acceptance limit. Forcing data-advertisement-kind=primary also failed ('no primary ad slot available') for offers whose only free creative was secondary. Left as placeholder per spec; human can attach ads in editor after clearing the draft backlog."
     },
     {
-      "date": "2026-06-24",
-      "issue": 1,
+      "date": "2026-12-05",
+      "issue": 8,
+      "slot": 2,
+      "type": "placeholder",
+      "advertiser": "none",
+      "note": "Same ad-network acceptance block as slot 1."
+    },
+    {
+      "date": "2026-12-05",
+      "issue": 8,
       "slot": 3,
       "type": "placeholder",
-      "advertiser": "none"
+      "advertiser": "none",
+      "note": "Same ad-network acceptance block as slot 1."
     }
   ]
 }

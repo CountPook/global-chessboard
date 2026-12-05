@@ -1,37 +1,39 @@
 {
-  "last_issue_number": 1,
+  "last_issue_number": 8,
+  "notes": "Issue numbering corrected on 2026-12-05: the most recent PUBLISHED issue was #7 (post_178199d6, Putin/Kuril + Mecca pact + C919, published 2026-08-17). The prior state file wrongly said last_issue_number 1. Today's issue is #8. Note: this publication also auto-creates a geopolitics DRAFT almost every day (~10:25 UTC) that has NOT been published since 2026-08-17, so unpublished drafts are piling up. covered-topics only tracks published/issue topics plus the current run. Entries older than 30 days are pruned.",
   "topics": [
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Washington Eases Iran Oil Sanctions as a Fragile Nuclear Bargain Takes Shape",
+      "date": "2026-12-05",
+      "issue": 8,
+      "title": "US Envoys Press a Ukraine Deal as Europe Weighs Fresh Pressure on Russia",
+      "region": "Europe",
+      "sources": [
+        "https://www.nbcnews.com/world/ukraine/russia-war-kushner-witkoff-discuss-new-peace-plan-rcna602463",
+        "https://www.pbs.org/newshour/world/u-s-envoys-witkoff-and-kushner-hold-talks-in-ukraine-after-meeting-with-putin",
+        "https://meduza.io/en/feature/2026/12/02/witkoff-and-kushner-brief-the-senate-on-russia-ukraine-peace-talks-for-the-first-time-draw-democratic-criticism",
+        "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "issue": 8,
+      "title": "Kim Jong Un Visits Beijing in the First North Korean State Visit Since 1982",
+      "region": "Indo-Pacific / Northeast Asia",
+      "sources": [
+        "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html",
+        "https://www.washingtonpost.com/world/2026/12/02/north-korea-china-kim-xi-economy-trump/",
+        "https://www.usnews.com/news/world/articles/2026-12-02/what-to-know-about-north-korean-leader-kims-summit-with-chinese-president-xi"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "issue": 8,
+      "title": "Iran Hosts a Regional Economic Summit to Blunt US Sanctions",
       "region": "Middle East",
       "sources": [
-        "https://www.aljazeera.com/news/2026/6/22/us-partially-lifts-iran-oil-sanctions-amid-encouraging-talks",
-        "https://www.cbc.ca/news/world/united-states-iran-oil-sales-peace-deal-9.7244322",
-        "https://tribune.com.pk/story/2614666/us-eases-iran-oil-sanctions-with-60-day-waiver"
-      ]
-    },
-    {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Ukraine's Deep Strikes Meet Russia's Grinding Advance in the Donbas",
-      "region": "Eastern Europe",
-      "sources": [
-        "https://www.npr.org/2026/06/18/g-s1-128782/moscow-ukraine-drone-attack-russia-oil-refinery",
-        "https://www.foreignexchanges.news/p/world-roundup-june-23-2026",
-        "https://www.globalsecurity.org/military/world/war/russo-ukraine-2026-06.htm"
-      ]
-    },
-    {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Sudan's Army Pushes Into Blue Nile as the War Widens Toward Ethiopia",
-      "region": "Africa / Global South",
-      "sources": [
-        "https://sudantribune.com/article/315409",
-        "https://www.aa.com.tr/en/africa/sudanese-army-says-it-repelled-rsf-attack-in-blue-nile-state/3823657",
-        "https://en.wikipedia.org/wiki/2026_Blue_Nile_campaign"
+        "https://www.washingtonpost.com/world/2026/12/04/iran-war-us-trade-sanctions-borders/",
+        "https://abcnews.com/Business/wireStory/iran-courts-neighbors-seeks-relief-us-blockade-sanctions-138656774",
+        "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war"
       ]
     }
   ]

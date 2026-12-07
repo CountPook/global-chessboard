@@ -1,37 +1,38 @@
 {
-  "last_issue_number": 1,
+  "last_issue_number": 8,
+  "note": "last_issue_number tracks the masthead number used on the draft built each run. The last issue actually PUBLISHED/sent to subscribers was #7 (2026-08-17). Issues numbered #8 have been drafted daily since mid-August but never scheduled or sent, so every new run continues to build #8 (the next issue after the last published #7). Topics older than 30 days are dropped.",
   "topics": [
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Washington Eases Iran Oil Sanctions as a Fragile Nuclear Bargain Takes Shape",
+      "date": "2026-12-07",
+      "issue": 8,
+      "title": "Eisenkot Moves to Form a Government and End the Netanyahu Era",
       "region": "Middle East",
       "sources": [
-        "https://www.aljazeera.com/news/2026/6/22/us-partially-lifts-iran-oil-sanctions-amid-encouraging-talks",
-        "https://www.cbc.ca/news/world/united-states-iran-oil-sales-peace-deal-9.7244322",
-        "https://tribune.com.pk/story/2614666/us-eases-iran-oil-sanctions-with-60-day-waiver"
+        "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+        "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel",
+        "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230"
       ]
     },
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Ukraine's Deep Strikes Meet Russia's Grinding Advance in the Donbas",
-      "region": "Eastern Europe",
+      "date": "2026-12-07",
+      "issue": 8,
+      "title": "Kim Jong Un Makes His First State Visit to China",
+      "region": "East Asia",
       "sources": [
-        "https://www.npr.org/2026/06/18/g-s1-128782/moscow-ukraine-drone-attack-russia-oil-refinery",
-        "https://www.foreignexchanges.news/p/world-roundup-june-23-2026",
-        "https://www.globalsecurity.org/military/world/war/russo-ukraine-2026-06.htm"
+        "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+        "https://www.abc.net.au/news/2026-12-01/kim-jong-un-visits-china-for-first-state-visit/107449288",
+        "https://beyondparallel.csis.org/kim-jong-uns-state-visit-china-and-north-korea-together-again/"
       ]
     },
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Sudan's Army Pushes Into Blue Nile as the War Widens Toward Ethiopia",
+      "date": "2026-12-07",
+      "issue": 8,
+      "title": "Rwanda Backed Rebels Advance Toward Uvira in Eastern Congo",
       "region": "Africa / Global South",
       "sources": [
-        "https://sudantribune.com/article/315409",
-        "https://www.aa.com.tr/en/africa/sudanese-army-says-it-repelled-rsf-attack-in-blue-nile-state/3823657",
-        "https://en.wikipedia.org/wiki/2026_Blue_Nile_campaign"
+        "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira",
+        "https://www.arabnews.pk/world/western-powers-urge-halt-to-anti-govt-advance-in-east-drc-3009106",
+        "https://www.wsls.com/news/world/2026/12/04/congos-rebel-violence-rages-on-a-year-after-trump-said-he-ended-it/"
       ]
     }
   ]

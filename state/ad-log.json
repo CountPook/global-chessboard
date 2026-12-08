@@ -8,6 +8,26 @@
       "net_new_subscribers_7d": 2,
       "open_rate_7d": 0.0,
       "click_rate_7d": 0.0
+    },
+    {
+      "date": "2026-12-08",
+      "issue": 2,
+      "graded_post_id": "post_178199d6-8943-47a0-bccb-b38b778953f8",
+      "graded_post_title": "Putin's Kuril Islands Visit, the Mecca Defense Pact, and China's C919 Goes Global",
+      "graded_post_published": "2026-08-17",
+      "note": "State memory covered only issue #1, but the publication in fact published issues through 2026-08-17 and then went quiet for ~4 months before this run. Graded the newest published post (Aug 17). It delivered to 13 recipients (100% delivery), 30.77% open rate (4 unique opens), 50% raw click rate / 25% verified (2 unique raw clicks, 1 verified), 0% bounce, and 1 unsubscribe (7.69%). No real ad revenue recorded for that post window. Publication has since drifted from 14 to 12 active subscribers with 0 new / 0 churned in the trailing 7 days and $0.00 earnings, consistent with the publishing gap. Takeaway: open rate is healthy for a tiny list, but the single unsubscribe on 13 sends is a meaningful share; re-engagement after the gap and list growth are the priorities, not ad load.",
+      "graded_email_sent": 13,
+      "graded_open_rate": 30.77,
+      "graded_click_rate_raw": 50.0,
+      "graded_click_rate_verified": 25.0,
+      "graded_unsubscribes": 1,
+      "graded_unsubscribe_rate": 7.69,
+      "subscribers_active": 12,
+      "net_new_subscribers_7d": 0,
+      "churned_subscribers_7d": 0,
+      "open_rate_7d": 0.0,
+      "click_rate_7d": 0.0,
+      "earnings_7d": "$0.00"
     }
   ],
   "ad_slots": [
@@ -38,6 +58,36 @@
       "slot": 3,
       "type": "placeholder",
       "advertiser": "none"
+    },
+    {
+      "date": "2026-12-08",
+      "issue": 2,
+      "slot": 1,
+      "type": "real",
+      "advertiser": "Roku",
+      "ad_headline": "It's time to set up your holiday streaming campaign",
+      "offer_id_at_placement": "211916775",
+      "advertisement_id": "a8f90663-fa48-4a1d-9bed-3f18c2374e22",
+      "payout_model": "cpc",
+      "payout_per_click_cents": 375,
+      "creative_kind": "primary",
+      "send_by": "2026-12-13T10:22:44Z"
+    },
+    {
+      "date": "2026-12-08",
+      "issue": 2,
+      "slot": 2,
+      "type": "placeholder",
+      "advertiser": "none",
+      "note": "Ad network allows only one network placement per post on this plan; a second accepted ad was rejected with 'No primary ad slot is available in this post'. Highest-CPC offer (Roku) placed in slot 1; slots 2 and 3 left as labeled placeholders."
+    },
+    {
+      "date": "2026-12-08",
+      "issue": 2,
+      "slot": 3,
+      "type": "placeholder",
+      "advertiser": "none",
+      "note": "Second placeholder. Next-ranked unused offers this run were Wispr Flow (300c) and SABRE (262c), both valid through 2026-12-13 but unplaceable due to the one-slot limit."
     }
   ]
 }

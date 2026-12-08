@@ -1,37 +1,37 @@
 {
-  "last_issue_number": 1,
+  "last_issue_number": 2,
   "topics": [
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Washington Eases Iran Oil Sanctions as a Fragile Nuclear Bargain Takes Shape",
+      "date": "2026-12-08",
+      "issue": 2,
+      "title": "Europe Finalizes a Peace Framework for Ukraine as Moscow Holds Back",
+      "region": "Europe",
+      "sources": [
+        "https://www.pbs.org/newshour/world/ukraine-and-russia-appear-deadlocked-over-next-steps-in-effort-to-end-the-war",
+        "https://www.yahoo.com/news/politics/articles/eu-developing-mechanism-swiftly-reimpose-174700139.html",
+        "https://theintelligent.co.uk/international/2026/european-allies-finalise-framework-ukraine-russia-peace-talks-including"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "issue": 2,
+      "title": "A Water Cannon Off Ilocos Norte Reopens the South China Sea Standoff",
+      "region": "Indo-Pacific",
+      "sources": [
+        "https://nbcnews.com/world/china/south-china-sea-clash-us-backs-philippines-china-fires-water-cannon-pa-rcna613243",
+        "https://www.gmanetwork.com/news/topstories/nation/1011803/us-embassy-slams-china-s-irresponsible-dangerous-actions-vs-pcg-ship-off-ilocos-norte/story/",
+        "https://manilatimes.net/2026/12/08/news/three-more-countries-call-out-china-coast-guard-over-dangerous-actions-vs-ph-vessel/2485509"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "issue": 2,
+      "title": "Tankers Burn in the Strait of Hormuz as US and Iran Talks Stall",
       "region": "Middle East",
       "sources": [
-        "https://www.aljazeera.com/news/2026/6/22/us-partially-lifts-iran-oil-sanctions-amid-encouraging-talks",
-        "https://www.cbc.ca/news/world/united-states-iran-oil-sales-peace-deal-9.7244322",
-        "https://tribune.com.pk/story/2614666/us-eases-iran-oil-sanctions-with-60-day-waiver"
-      ]
-    },
-    {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Ukraine's Deep Strikes Meet Russia's Grinding Advance in the Donbas",
-      "region": "Eastern Europe",
-      "sources": [
-        "https://www.npr.org/2026/06/18/g-s1-128782/moscow-ukraine-drone-attack-russia-oil-refinery",
-        "https://www.foreignexchanges.news/p/world-roundup-june-23-2026",
-        "https://www.globalsecurity.org/military/world/war/russo-ukraine-2026-06.htm"
-      ]
-    },
-    {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Sudan's Army Pushes Into Blue Nile as the War Widens Toward Ethiopia",
-      "region": "Africa / Global South",
-      "sources": [
-        "https://sudantribune.com/article/315409",
-        "https://www.aa.com.tr/en/africa/sudanese-army-says-it-repelled-rsf-attack-in-blue-nile-state/3823657",
-        "https://en.wikipedia.org/wiki/2026_Blue_Nile_campaign"
+        "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+        "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+        "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
       ]
     }
   ]

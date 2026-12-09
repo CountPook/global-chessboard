@@ -1,37 +1,38 @@
 {
-  "last_issue_number": 1,
+  "last_issue_number": 8,
+  "note": "Issue numbering read from the masthead of the most recently published issue (#7, 2026-08-17), not from this file, which had fallen out of sync at last_issue_number 1. Reset to 8 on 2026-12-09. Topics older than 30 days are pruned each run.",
   "topics": [
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Washington Eases Iran Oil Sanctions as a Fragile Nuclear Bargain Takes Shape",
-      "region": "Middle East",
+      "date": "2026-12-09",
+      "issue": 8,
+      "title": "Pakistan Strikes Inside Afghanistan After a Deadly Attack on the Reko Diq Mine",
+      "region": "South Asia",
       "sources": [
-        "https://www.aljazeera.com/news/2026/6/22/us-partially-lifts-iran-oil-sanctions-amid-encouraging-talks",
-        "https://www.cbc.ca/news/world/united-states-iran-oil-sales-peace-deal-9.7244322",
-        "https://tribune.com.pk/story/2614666/us-eases-iran-oil-sanctions-with-60-day-waiver"
+        "https://www.arabnews.com/world/pakistan-says-it-killed-dozens-in-afghanistan-after-barrick-mine-attack-3015637",
+        "https://www.thedailystar.net/news/world/news/pakistan-says-more-three-dozen-terrorists-killed-after-barrick-mine-attack-4355686",
+        "https://www.al-monitor.com/originals/2026/12/pakistan-says-it-killed-dozens-afghanistan-after-barrick-mine-attack"
       ]
     },
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Ukraine's Deep Strikes Meet Russia's Grinding Advance in the Donbas",
-      "region": "Eastern Europe",
+      "date": "2026-12-09",
+      "issue": 8,
+      "title": "The ICC's Member States Close Ranks Against American Sanctions",
+      "region": "Global Governance",
       "sources": [
-        "https://www.npr.org/2026/06/18/g-s1-128782/moscow-ukraine-drone-attack-russia-oil-refinery",
-        "https://www.foreignexchanges.news/p/world-roundup-june-23-2026",
-        "https://www.globalsecurity.org/military/world/war/russo-ukraine-2026-06.htm"
+        "https://www.rappler.com/world/europe/icc-states-resolution-mitigate-delay-us-sanctions/",
+        "https://www.al-monitor.com/originals/2026/12/icc-states-adopt-resolution-trying-mitigate-or-delay-us-sanctions",
+        "https://www.sundaytimes.timeslive.co.za/news/2026-12-07-icc-members-unite-against-us-sanctions-threat/"
       ]
     },
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Sudan's Army Pushes Into Blue Nile as the War Widens Toward Ethiopia",
-      "region": "Africa / Global South",
+      "date": "2026-12-09",
+      "issue": 8,
+      "title": "Europe Moves Toward a Record Sanctions Package on Russia",
+      "region": "Europe",
       "sources": [
-        "https://sudantribune.com/article/315409",
-        "https://www.aa.com.tr/en/africa/sudanese-army-says-it-repelled-rsf-attack-in-blue-nile-state/3823657",
-        "https://en.wikipedia.org/wiki/2026_Blue_Nile_campaign"
+        "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/112326-eu-moves-to-ban-tankers-insured-in-russia-repair-services-at-russian-refineries",
+        "https://euneighbourseast.eu/news/latest-news/ursula-von-der-leyen-presents-22nd-package-of-eu-sanctions-against-russia/",
+        "https://united24media.com/war-in-ukraine/eu-targets-60-russian-banks-shadow-fleet-and-ex-combatants-in-new-sanctions-package-24645"
       ]
     }
   ]

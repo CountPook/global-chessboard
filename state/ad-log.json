@@ -3,11 +3,28 @@
     {
       "date": "2026-06-24",
       "issue": 1,
-      "note": "No prior real newsletter issue to grade. The only published post is a placeholder titled 'New post' (post_a6a02adf-dbc2-4b32-821f-74a7845965c0, published 2026-05-31), sent to a single test recipient. Publication baseline at run time: 14 active subscribers, +2 net new in the last 7 days, aggregate open/click rate 0.0% (no real campaign sent yet), earnings $2.24 (last 7 days). Use this as the baseline for grading issue #1 on the next run.",
+      "note": "Baseline run. No prior real newsletter to grade. Publication at 14 active subscribers, +2 net new (7d), 0.0% open/click (no real campaign sent yet), earnings $2.24 (7d).",
       "subscribers_active": 14,
       "net_new_subscribers_7d": 2,
       "open_rate_7d": 0.0,
       "click_rate_7d": 0.0
+    },
+    {
+      "date": "2026-12-09",
+      "graded_issue": 7,
+      "graded_post_id": "post_178199d6-8943-47a0-bccb-b38b778953f8",
+      "graded_post_sent": "2026-08-17",
+      "note": "Graded the most recently published issue (#7, Kuril Islands / Mecca pact / C919). State had not been updated for issues 2 through 7, so this is the first grading since issue 1. 30.77% open rate on 13 delivered (4 unique opens), verified click rate 25% (1 verified, 2 raw unique clicks), 1 unsubscribe (7.69%), 0 spam, 100% delivery. Issue #7 ads were Finance Advisors (primary) and 1440 (secondary).",
+      "email_delivered": 13,
+      "open_rate": 30.77,
+      "click_rate_verified": 25.0,
+      "unique_clicks_raw": 2,
+      "unsubscribes": 1,
+      "unsubscribe_rate": 7.69,
+      "spam_reports": 0,
+      "subscribers_active_now": 12,
+      "net_new_subscribers_7d": 0,
+      "earnings_7d": "$0.00"
     }
   ],
   "ad_slots": [
@@ -17,13 +34,8 @@
       "slot": 1,
       "type": "real",
       "advertiser": "I Hate It Here",
-      "ad_headline": "The free newsletter making HR less lonely",
-      "offer_id_at_placement": "71499732",
-      "advertisement_id": "d5d338ed-6033-47c1-987a-0d6cf13d855e",
       "payout_model": "cpc",
-      "payout_per_click_cents": 131,
-      "creative_kind": "primary",
-      "send_by": "2026-06-29T07:09:42Z"
+      "payout_per_click_cents": 131
     },
     {
       "date": "2026-06-24",
@@ -38,6 +50,43 @@
       "slot": 3,
       "type": "placeholder",
       "advertiser": "none"
+    },
+    {
+      "date": "2026-12-09",
+      "issue": 8,
+      "slot": 1,
+      "type": "real",
+      "advertiser": "Roku",
+      "advertisement_id": "0a16e86b-b8d6-4959-97eb-063f53a8c079",
+      "ad_headline": "It's time to set up your holiday streaming campaign",
+      "creative_kind": "primary",
+      "payout_model": "cpc",
+      "payout_per_click_cents": 375
+    },
+    {
+      "date": "2026-12-09",
+      "issue": 8,
+      "slot": 2,
+      "type": "real",
+      "advertiser": "Wispr Flow",
+      "advertisement_id": "d9d27a0d-49c1-4cec-b504-36bb373bcde6",
+      "ad_headline": "Stop typing AI prompts. Start talking.",
+      "creative_kind": "secondary",
+      "payout_model": "cpc",
+      "payout_per_click_cents": 300
+    },
+    {
+      "date": "2026-12-09",
+      "issue": 8,
+      "slot": 3,
+      "type": "real",
+      "advertiser": "MarketBeat",
+      "advertisement_id": "d52f60b1-ef00-4289-8a69-51c559805ca5",
+      "ad_headline": "10 AI Stocks to Lead the Next Decade",
+      "creative_kind": "secondary",
+      "payout_model": "cpc",
+      "payout_per_click_cents": 206
     }
-  ]
+  ],
+  "ad_placement_notes": "A post exposes only ONE 'primary' ad-network slot. Placing more than one advertisementOpportunity with data-advertisement-kind='primary' is rejected ('No primary ad slot is available in this post'). Use one primary (highest-value offer) plus the rest as 'secondary' to run 3 ads. Offer IDs rotate on every list_ad_offers call, so refetch immediately before save_post."
 }

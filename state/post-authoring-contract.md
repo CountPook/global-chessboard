@@ -32,6 +32,10 @@ Cached 2026-06-24 from learn_post_authoring. Re-fetch if beehiiv behavior change
   list_ad_offers ROTATE between calls. Call list_ad_offers immediately before
   save_post and use the fresh id, or the save is rejected as "Unknown ad offer".
   data-advertisement-kind = primary (with logo) | secondary (no logo).
+  IMPORTANT (learned 2026-12-09): a post exposes only ONE 'primary' ad slot.
+  Placing two or more ad blocks with data-advertisement-kind="primary" is
+  rejected ("No 'primary' ad slot is available in this post"). To run 3 ads,
+  use ONE primary (the highest-value offer) and make the rest "secondary".
 - **Direct sponsorship**: <div class="node-sponsorship" data-agreement-item-id="<uuid>"></div>
 - **Merge tags**: {{current_date_full}} (date, "full" suffix), {{unsubscribe_url}},
   {{subscriber_preferences_url}}, {{first_name|there}} (with fallback).

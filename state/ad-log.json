@@ -3,11 +3,31 @@
     {
       "date": "2026-06-24",
       "issue": 1,
-      "note": "No prior real newsletter issue to grade. The only published post is a placeholder titled 'New post' (post_a6a02adf-dbc2-4b32-821f-74a7845965c0, published 2026-05-31), sent to a single test recipient. Publication baseline at run time: 14 active subscribers, +2 net new in the last 7 days, aggregate open/click rate 0.0% (no real campaign sent yet), earnings $2.24 (last 7 days). Use this as the baseline for grading issue #1 on the next run.",
+      "note": "No prior real newsletter issue to grade. The only published post was a placeholder 'New post' sent to a single test recipient. Publication baseline at run time: 14 active subscribers, +2 net new in last 7 days, 0.0% open/click (no real campaign sent yet), earnings $2.24 (last 7 days).",
       "subscribers_active": 14,
       "net_new_subscribers_7d": 2,
       "open_rate_7d": 0.0,
       "click_rate_7d": 0.0
+    },
+    {
+      "date": "2026-12-10",
+      "issue": 2,
+      "note": "State was stale: covered-topics tracked only issue #1, but beehiiv shows 127 posts and 8 published (newest 2026-08-17). The list has gone dormant since August. Graded the most recent PUBLISHED post, 'Putin's Kuril Islands Visit, the Mecca Defense Pact, and China's C919 Goes Global' (post_178199d6, scheduled 2026-08-17): 13 emails sent, 100% delivery, 30.77% open rate (4 unique opens), 50% raw click rate / 25% verified (2 unique raw clicks), 1 unsubscribe (7.69%), 0 web views, 0 spam. Publication now: 12 active subscribers (down from 14 at issue #1), 0 net new and 0.0% open/click over the last 4 weeks (no sends), earnings $0.00. Takeaway: open rate was healthy for a tiny list, but the list is shrinking and dormant; no repeat advertiser from issue #1 ('I Hate It Here') was offered today, so no CTR blending was possible.",
+      "subscribers_active": 12,
+      "net_new_subscribers_7d": 0,
+      "open_rate_7d": 0.0,
+      "click_rate_7d": 0.0,
+      "graded_post": {
+        "post_id": "post_178199d6-8943-47a0-bccb-b38b778953f8",
+        "title": "Putin's Kuril Islands Visit, the Mecca Defense Pact, and China's C919 Goes Global",
+        "scheduled_at": "2026-08-17",
+        "total_sent": 13,
+        "open_rate": 30.77,
+        "click_rate_raw": 50,
+        "click_rate_verified": 25,
+        "unsubscribes": 1,
+        "unsubscribe_rate": 7.69
+      }
     }
   ],
   "ad_slots": [
@@ -38,6 +58,36 @@
       "slot": 3,
       "type": "placeholder",
       "advertiser": "none"
+    },
+    {
+      "date": "2026-12-10",
+      "issue": 2,
+      "slot": 1,
+      "type": "real",
+      "advertiser": "Wispr Flow",
+      "ad_headline": "Canto-2 is Wispr Flow's most accurate speech-to-text model yet",
+      "offer_id_at_placement": "214503501",
+      "advertisement_id": "2f9fc3fd-b2cb-47b7-9b21-0f3998e1399d",
+      "payout_model": "cpc",
+      "payout_per_click_cents": 300,
+      "creative_kind": "primary",
+      "send_by": "2026-12-15T10:21:17Z"
+    },
+    {
+      "date": "2026-12-10",
+      "issue": 2,
+      "slot": 2,
+      "type": "placeholder",
+      "advertiser": "none",
+      "note": "beehiiv ad network allows only one 'primary' ad slot per post for this publication; save_post rejected a second/third primary ad ('No primary ad slot is available'). Slots 2 and 3 rendered as placeholders, matching issue #1."
+    },
+    {
+      "date": "2026-12-10",
+      "issue": 2,
+      "slot": 3,
+      "type": "placeholder",
+      "advertiser": "none",
+      "note": "See slot 2 note."
     }
   ]
 }

@@ -32,6 +32,11 @@ Cached 2026-06-24 from learn_post_authoring. Re-fetch if beehiiv behavior change
   list_ad_offers ROTATE between calls. Call list_ad_offers immediately before
   save_post and use the fresh id, or the save is rejected as "Unknown ad offer".
   data-advertisement-kind = primary (with logo) | secondary (no logo).
+  LIMIT (confirmed 2026-12-10): this publication's ad network allows only ONE
+  'primary' ad opportunity per post. Placing a 2nd/3rd primary ad makes save_post
+  fail atomically with "No 'primary' ad slot is available in this post". So place
+  the single highest-value real ad in one slot and render the other AD_SLOTS as the
+  Step 3f placeholder block. Issue #1 and issue #2 both ran 1 real ad + 2 placeholders.
 - **Direct sponsorship**: <div class="node-sponsorship" data-agreement-item-id="<uuid>"></div>
 - **Merge tags**: {{current_date_full}} (date, "full" suffix), {{unsubscribe_url}},
   {{subscriber_preferences_url}}, {{first_name|there}} (with fallback).

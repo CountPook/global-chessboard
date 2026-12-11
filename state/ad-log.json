@@ -3,11 +3,40 @@
     {
       "date": "2026-06-24",
       "issue": 1,
-      "note": "No prior real newsletter issue to grade. The only published post is a placeholder titled 'New post' (post_a6a02adf-dbc2-4b32-821f-74a7845965c0, published 2026-05-31), sent to a single test recipient. Publication baseline at run time: 14 active subscribers, +2 net new in the last 7 days, aggregate open/click rate 0.0% (no real campaign sent yet), earnings $2.24 (last 7 days). Use this as the baseline for grading issue #1 on the next run.",
+      "note": "No prior real newsletter issue to grade. The only published post was a placeholder 'New post' sent to a single test recipient. Baseline at run time: 14 active subscribers, +2 net new in 7 days, 0.0% open/click (no real campaign yet), $2.24 earnings (7d).",
       "subscribers_active": 14,
       "net_new_subscribers_7d": 2,
       "open_rate_7d": 0.0,
       "click_rate_7d": 0.0
+    },
+    {
+      "date": "2026-12-11",
+      "issue": 8,
+      "graded_post": "post_178199d6-8943-47a0-bccb-b38b778953f8",
+      "graded_post_title": "Putin's Kuril Islands Visit, the Mecca Defense Pact, and China's C919 Goes Global (ISSUE #7)",
+      "graded_post_sent_at": "2026-08-17",
+      "note": "Graded the most recent published issue (#7, Aug 17). The newsletter has been dormant since then, roughly four months with no sends, so last-7-days publication stats are all zero. Active subscribers slipped from 14 (issue #1) to 12. Issue #7 itself: 13 sent, 13 delivered (100%), 30.77% open rate (4 unique opens), 50% raw click rate / 25% verified (2 unique raw clicks, 1 verified), 7.69% unsubscribe rate (1 unsubscribe), 0 web views. Takeaway: a ~31% open on a 13-person list is acceptable for a nascent list, but the single unsubscribe is a high proportional churn and the long dormancy is the real problem. Re-engagement, not optimization, is the priority for issue #8.",
+      "graded_post_stats": {
+        "total_sent": 13,
+        "total_delivered": 13,
+        "delivery_rate": 100,
+        "open_rate": 30.77,
+        "unique_opens": 4,
+        "click_rate_raw": 50,
+        "click_rate_verified": 25,
+        "unique_clicks_raw": 2,
+        "unique_clicks_verified": 1,
+        "unsubscribe_rate": 7.69,
+        "total_unsubscribes": 1,
+        "web_views": 0
+      },
+      "publication_now": {
+        "current_active_subscribers": 12,
+        "last_7_days_open_rate": 0.0,
+        "last_7_days_click_rate": 0.0,
+        "last_7_days_net_subscribers": 0,
+        "last_7_days_earnings_usd": 0.0
+      }
     }
   ],
   "ad_slots": [
@@ -17,13 +46,8 @@
       "slot": 1,
       "type": "real",
       "advertiser": "I Hate It Here",
-      "ad_headline": "The free newsletter making HR less lonely",
-      "offer_id_at_placement": "71499732",
-      "advertisement_id": "d5d338ed-6033-47c1-987a-0d6cf13d855e",
-      "payout_model": "cpc",
       "payout_per_click_cents": 131,
-      "creative_kind": "primary",
-      "send_by": "2026-06-29T07:09:42Z"
+      "payout_model": "cpc"
     },
     {
       "date": "2026-06-24",
@@ -38,6 +62,31 @@
       "slot": 3,
       "type": "placeholder",
       "advertiser": "none"
+    },
+    {
+      "date": "2026-12-11",
+      "issue": 8,
+      "slot": 1,
+      "type": "placeholder",
+      "advertiser": "none",
+      "note": "Intended to place Wispr Flow (CPC 300c, offer 215721771), the top offer by payout. Rejected by beehiiv: 'can not accept any more opportunities'. Account-level ad-network acceptance quota appears exhausted."
+    },
+    {
+      "date": "2026-12-11",
+      "issue": 8,
+      "slot": 2,
+      "type": "placeholder",
+      "advertiser": "none",
+      "note": "Intended Upside (CPC 225c, offer 215721767). Same acceptance-quota rejection."
+    },
+    {
+      "date": "2026-12-11",
+      "issue": 8,
+      "slot": 3,
+      "type": "placeholder",
+      "advertiser": "none",
+      "note": "Intended Hawaiian Airlines (CPC 225c, offer 215721773). Same acceptance-quota rejection."
     }
-  ]
+  ],
+  "ad_offers_seen_2026_12_11": "15 offers available, all send_by 2026-12-16 (none expired before today's 16:00 UTC send). No direct sponsorship agreements (status=waiting: 0). Top CPC offers: Wispr Flow 300c, Upside 225c, Hawaiian Airlines 225c, MarketBeat/HubSpot/1440 Media 206c each. Repeat advertiser from issue #7: 1440 Media (ran as '1440'); no realized CTR was logged for it, so no blended adjustment was possible. All three placements were rejected with 'can not accept any more opportunities', so all slots ran as placeholders. A human can place these ads manually in the beehiiv editor if the quota has reset."
 }

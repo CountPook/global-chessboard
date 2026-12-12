@@ -8,6 +8,35 @@
       "net_new_subscribers_7d": 2,
       "open_rate_7d": 0.0,
       "click_rate_7d": 0.0
+    },
+    {
+      "date": "2026-12-12",
+      "graded_issue": 7,
+      "graded_post_id": "post_178199d6-8943-47a0-bccb-b38b778953f8",
+      "graded_post_published": "2026-08-17",
+      "note": "First real grading. State had drifted (last recorded issue was #1 from June), but seven issues have actually published; the newest published at run time was Issue #7 (Kuril Islands / Mecca pact / C919), so this run built Issue #8. Issue #7 reached a very small list: 13 emails sent, 100% delivered, 30.77% open rate (4 unique opens), 1 verified unique click (25% verified CTR; 50% raw), 1 unsubscribe (7.69%), 0 spam, 0 bounces, 0 web views. On a list this small each metric is one or two people, so read directionally, not statistically. Publication is not growing: 12 active subscribers now versus 14 at the Issue #1 baseline. Last-7-day open/click show 0% only because no issue was sent in that window. Earnings last 7 days: $0.00. Issue #7 carried 2 real ads (Finance Advisors primary, 1440 secondary); the real lever on revenue is list growth, not ad selection, at this size.",
+      "issue7_stats": {
+        "total_sent": 13,
+        "delivery_rate": 100,
+        "open_rate": 30.77,
+        "unique_opens": 4,
+        "click_rate_raw": 50,
+        "click_rate_verified": 25,
+        "unique_verified_clicks": 1,
+        "unsubscribe_rate": 7.69,
+        "unsubscribes": 1,
+        "spam_reports": 0,
+        "bounce_rate": 0,
+        "web_views": 0
+      },
+      "publication_last_7_days": {
+        "active_subscribers": 12,
+        "new_subscribers": 0,
+        "churned_subscribers": 0,
+        "open_rate": 0.0,
+        "click_rate": 0.0,
+        "earnings": "$0.00"
+      }
     }
   ],
   "ad_slots": [
@@ -38,6 +67,37 @@
       "slot": 3,
       "type": "placeholder",
       "advertiser": "none"
+    },
+    {
+      "date": "2026-12-12",
+      "issue": 8,
+      "slot": 1,
+      "type": "placeholder",
+      "advertiser": "none",
+      "intended_advertiser": "Wispr Flow",
+      "intended_payout_per_click_cents": 300,
+      "reason": "Ad network rejected the placement: 'can not accept any more opportunities'. Top-ranked offer by CPC would have been Wispr Flow."
+    },
+    {
+      "date": "2026-12-12",
+      "issue": 8,
+      "slot": 2,
+      "type": "placeholder",
+      "advertiser": "none",
+      "intended_advertiser": "Hawaiian Airlines",
+      "intended_payout_per_click_cents": 225,
+      "reason": "Ad network rejected the placement: 'can not accept any more opportunities'. Second-ranked offer by CPC would have been Hawaiian Airlines."
+    },
+    {
+      "date": "2026-12-12",
+      "issue": 8,
+      "slot": 3,
+      "type": "placeholder",
+      "advertiser": "none",
+      "intended_advertiser": "1440 Media",
+      "intended_payout_per_click_cents": 206,
+      "reason": "Ad network rejected the placement: 'can not accept any more opportunities'. Third pick (tie at 206 cpc with MarketBeat and HubSpot for Startups) was 1440 Media for topical fit."
     }
-  ]
+  ],
+  "ad_network_note_2026-12-12": "No waiting direct sponsorships. list_ad_offers returned 15 available offers, all with send_by 2026-12-17 (none expired before the 2026-12-12 16:00Z / 8am PT target send). Ranked by payout_per_click_cents: Wispr Flow 300, Upside/Hawaiian 225, MarketBeat/HubSpot/1440 Media 206, Katusa/TLDR/Morning Brew 187, etc. (two CPM offers: Genspark 525, Mode Data 375 on the first listing). No realized-CTR history existed for any of these advertisers to blend in. Every attempt to place real ads (3, then 2, then both individually) failed with 'can not accept any more opportunities', an ad-network/account-level cap, so all three slots shipped as labeled placeholders per Step 3f. This cap was not present for Issue #7, which ran 2 real ads, so it may clear on a later run; the publisher can add ads manually in beehiiv if it clears before send."
 }

@@ -1,6 +1,23 @@
 {
   "performance_history": [
     {
+      "date": "2026-12-13",
+      "graded_issue": 7,
+      "graded_post_id": "post_178199d6-8943-47a0-bccb-b38b778953f8",
+      "graded_post_sent_at": "2026-08-17",
+      "note": "Graded most-recent published issue (#7, Putin Kuril / Mecca pact / C919), the newest post returned by list_posts newest_first. Note a ~4-month gap: nothing has been sent since 2026-08-17, so last_7_days publication stats are all zero. Issue #7: 13 delivered (100% delivery), open rate 30.77% (4 unique opens), click rate 50% raw / 25% verified (2 unique raw clicks, 1 verified), unsubscribe rate 7.69% (1 unsub), 0 spam, 0 bounces. Performed well: open rate ~31% is solid for a tiny list; the Finance Advisors and 1440 house/ad placements both drew clicks. Did not perform well: 1 unsubscribe is 7.69% of a 13-person list, and the subscriber base has drifted down from 14 (June) to 12 now with 0 net new in the last 7 days, reflecting the long dormancy. Prior real advertiser on #7: Finance Advisors (CPC) in slot 1 and 1440 (CPC) in slot 2.",
+      "publication_active_subscribers": 12,
+      "net_new_subscribers_7d": 0,
+      "churned_subscribers_7d": 0,
+      "open_rate_7d": 0.0,
+      "click_rate_7d": 0.0,
+      "earnings_7d": "$0.00",
+      "issue7_open_rate": 30.77,
+      "issue7_click_rate_verified": 25.0,
+      "issue7_unsubscribe_rate": 7.69,
+      "issue7_delivered": 13
+    },
+    {
       "date": "2026-06-24",
       "issue": 1,
       "note": "No prior real newsletter issue to grade. The only published post is a placeholder titled 'New post' (post_a6a02adf-dbc2-4b32-821f-74a7845965c0, published 2026-05-31), sent to a single test recipient. Publication baseline at run time: 14 active subscribers, +2 net new in the last 7 days, aggregate open/click rate 0.0% (no real campaign sent yet), earnings $2.24 (last 7 days). Use this as the baseline for grading issue #1 on the next run.",
@@ -11,6 +28,28 @@
     }
   ],
   "ad_slots": [
+    {
+      "date": "2026-12-13",
+      "issue": 8,
+      "slot": 1,
+      "type": "placeholder",
+      "advertiser": "none",
+      "reason": "Ad network acceptance cap is saturated. list_sponsorship_agreement_items (waiting) returned 0. list_ad_offers returned strong CPC inventory (Wispr Flow 300c, Lovable/Upside 225c, MarketBeat/HubSpot/1440 206c, etc.), but placing any of them failed with 'can not accept any more opportunities' because the publication already holds its max accepted opportunities. The already-accepted opportunities (Roku 375c, Wispr Flow 300c x2, MarketBeat 206c) could not be embedded either: they are 'already placed in another post' (each is locked inside one of 130 unsent draft posts). Non-destructive options exhausted, so all 3 slots were rendered as labeled placeholders."
+    },
+    {
+      "date": "2026-12-13",
+      "issue": 8,
+      "slot": 2,
+      "type": "placeholder",
+      "advertiser": "none"
+    },
+    {
+      "date": "2026-12-13",
+      "issue": 8,
+      "slot": 3,
+      "type": "placeholder",
+      "advertiser": "none"
+    },
     {
       "date": "2026-06-24",
       "issue": 1,

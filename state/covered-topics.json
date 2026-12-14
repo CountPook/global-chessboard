@@ -1,38 +1,39 @@
 {
-  "last_issue_number": 1,
+  "last_issue_number": 8,
   "topics": [
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Washington Eases Iran Oil Sanctions as a Fragile Nuclear Bargain Takes Shape",
-      "region": "Middle East",
+      "date": "2026-12-14",
+      "issue": 8,
+      "title": "World Leaders Gather in Florida for a G20 Summit Marked by Absences",
+      "region": "Americas / Global Governance",
       "sources": [
-        "https://www.aljazeera.com/news/2026/6/22/us-partially-lifts-iran-oil-sanctions-amid-encouraging-talks",
-        "https://www.cbc.ca/news/world/united-states-iran-oil-sales-peace-deal-9.7244322",
-        "https://tribune.com.pk/story/2614666/us-eases-iran-oil-sanctions-with-60-day-waiver"
+        "https://www.pbs.org/newshour/world/why-the-trump-administration-has-barred-south-africa-from-the-g20-summit-in-florida",
+        "https://www.usnews.com/news/world/articles/2026-12-14/trump-gathers-world-leaders-in-south-florida-for-g20-summit",
+        "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
       ]
     },
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Ukraine's Deep Strikes Meet Russia's Grinding Advance in the Donbas",
+      "date": "2026-12-14",
+      "issue": 8,
+      "title": "Russia and Ukraine Agree to Holiday Truces and a Record Prisoner Exchange",
       "region": "Eastern Europe",
       "sources": [
-        "https://www.npr.org/2026/06/18/g-s1-128782/moscow-ukraine-drone-attack-russia-oil-refinery",
-        "https://www.foreignexchanges.news/p/world-roundup-june-23-2026",
-        "https://www.globalsecurity.org/military/world/war/russo-ukraine-2026-06.htm"
+        "https://www.washingtonpost.com/world/2026/12/11/russia-agrees-holiday-ceasefire-ukraine-after-trump-putin-call/",
+        "https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/",
+        "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays"
       ]
     },
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Sudan's Army Pushes Into Blue Nile as the War Widens Toward Ethiopia",
-      "region": "Africa / Global South",
+      "date": "2026-12-14",
+      "issue": 8,
+      "title": "India and Canada Conclude a Trade Pact and Revive a Fractured Relationship",
+      "region": "South Asia / Trade",
       "sources": [
-        "https://sudantribune.com/article/315409",
-        "https://www.aa.com.tr/en/africa/sudanese-army-says-it-repelled-rsf-attack-in-blue-nile-state/3823657",
-        "https://en.wikipedia.org/wiki/2026_Blue_Nile_campaign"
+        "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282",
+        "https://www.tribuneindia.com/news/world/modi-carney-talks-india-canada-seal-mega-trade-pact-decide-expansion-of-strategic-ties/",
+        "https://www.outlookindia.com/national/beyond-trade-india-canada-expand-defence-nuclear-and-space-cooperation"
       ]
     }
-  ]
+  ],
+  "_notes": "State was stale before this run: it recorded only issue #1 (2026-06-24), but beehiiv shows 7 real issues published through 2026-08-17 (the newest was issue #7). Today's run is therefore issue #8, derived from the masthead of the newest published post, not from the stale last_issue_number. Issue #1's topics were older than 30 days and have been dropped. Issues #2-#6 were never recorded here and are all older than 30 days, so they are not backfilled."
 }

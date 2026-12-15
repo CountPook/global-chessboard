@@ -3,9 +3,27 @@
     {
       "date": "2026-06-24",
       "issue": 1,
-      "note": "No prior real newsletter issue to grade. The only published post is a placeholder titled 'New post' (post_a6a02adf-dbc2-4b32-821f-74a7845965c0, published 2026-05-31), sent to a single test recipient. Publication baseline at run time: 14 active subscribers, +2 net new in the last 7 days, aggregate open/click rate 0.0% (no real campaign sent yet), earnings $2.24 (last 7 days). Use this as the baseline for grading issue #1 on the next run.",
+      "note": "No prior real newsletter issue to grade. The only published post was a placeholder 'New post' sent to a single test recipient. Baseline at run time: 14 active subscribers, +2 net new in 7 days, 0.0% aggregate open/click, earnings $2.24 (7d).",
       "subscribers_active": 14,
       "net_new_subscribers_7d": 2,
+      "open_rate_7d": 0.0,
+      "click_rate_7d": 0.0
+    },
+    {
+      "date": "2026-12-15",
+      "issue_graded": 7,
+      "graded_post_id": "post_178199d6-8943-47a0-bccb-b38b778953f8",
+      "graded_post_title": "Putin's Kuril Islands Visit, the Mecca Defense Pact, and China's C919 Goes Global",
+      "graded_post_published": "2026-08-17",
+      "note": "Most recent published issue (there was a gap: last publish was 2026-08-17, this run is 2026-12-15). Email: 13 delivered (100% delivery), open rate 30.77% (4 unique opens), 1 verified click, 1 unsubscribe (7.69%), 0 spam, 0 bounces. Publication: 12 active subscribers, 0 net new and 0 churn over the last 28 days (flat). Takeaway: healthy open rate for a tiny list, but one unsubscribe off 13 is a high rate, clicks and list growth are the weak points. Engagement on the ad link (1440 secondary) was minimal.",
+      "post_email_delivered": 13,
+      "post_open_rate": 30.77,
+      "post_click_rate_verified": 25.0,
+      "post_unique_verified_clicks": 1,
+      "post_unsubscribes": 1,
+      "post_unsubscribe_rate": 7.69,
+      "subscribers_active": 12,
+      "net_new_subscribers_28d": 0,
       "open_rate_7d": 0.0,
       "click_rate_7d": 0.0
     }
@@ -17,27 +35,52 @@
       "slot": 1,
       "type": "real",
       "advertiser": "I Hate It Here",
-      "ad_headline": "The free newsletter making HR less lonely",
-      "offer_id_at_placement": "71499732",
       "advertisement_id": "d5d338ed-6033-47c1-987a-0d6cf13d855e",
       "payout_model": "cpc",
       "payout_per_click_cents": 131,
+      "creative_kind": "primary"
+    },
+    { "date": "2026-06-24", "issue": 1, "slot": 2, "type": "placeholder", "advertiser": "none" },
+    { "date": "2026-06-24", "issue": 1, "slot": 3, "type": "placeholder", "advertiser": "none" },
+    {
+      "date": "2026-12-15",
+      "issue": 8,
+      "post_id": "post_d5069fd7-5523-4f5b-a1f1-d71be87d2ce5",
+      "slot": 1,
+      "type": "real",
+      "advertiser": "Wispr Flow",
+      "advertisement_id": "f75ec666-c952-4e89-8c58-839bafafab24",
+      "payout_model": "cpc",
+      "payout_per_click_cents": 300,
       "creative_kind": "primary",
-      "send_by": "2026-06-29T07:09:42Z"
+      "send_by": "2026-12-20T10:22:09Z"
     },
     {
-      "date": "2026-06-24",
-      "issue": 1,
+      "date": "2026-12-15",
+      "issue": 8,
+      "post_id": "post_d5069fd7-5523-4f5b-a1f1-d71be87d2ce5",
       "slot": 2,
-      "type": "placeholder",
-      "advertiser": "none"
+      "type": "real",
+      "advertiser": "Hawaiian Airlines",
+      "advertisement_id": "8bd1a68e-feb0-423d-84c5-39c76d0b9bba",
+      "payout_model": "cpc",
+      "payout_per_click_cents": 225,
+      "creative_kind": "secondary",
+      "send_by": "2026-12-20T10:22:09Z"
     },
     {
-      "date": "2026-06-24",
-      "issue": 1,
+      "date": "2026-12-15",
+      "issue": 8,
+      "post_id": "post_d5069fd7-5523-4f5b-a1f1-d71be87d2ce5",
       "slot": 3,
-      "type": "placeholder",
-      "advertiser": "none"
+      "type": "real",
+      "advertiser": "Bon Charge",
+      "advertisement_id": "6ccf5fce-fbc8-468c-9a49-dcbc55972d46",
+      "payout_model": "cpc",
+      "payout_per_click_cents": 225,
+      "creative_kind": "secondary",
+      "send_by": "2026-12-20T10:22:09Z"
     }
-  ]
+  ],
+  "_notes": "Only one 'primary' (with-logo) ad slot is available per post on this plan; additional ads must use 'secondary'. In issue #8, slot 1 = primary, slots 2 and 3 = secondary. Ad offer IDs from list_ad_offers rotate on every call; fetch them immediately before save_post and do not call list_ad_offers again before saving."
 }

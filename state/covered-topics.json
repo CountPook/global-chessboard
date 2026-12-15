@@ -1,38 +1,39 @@
 {
-  "last_issue_number": 1,
+  "last_issue_number": 8,
   "topics": [
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Washington Eases Iran Oil Sanctions as a Fragile Nuclear Bargain Takes Shape",
-      "region": "Middle East",
+      "date": "2026-12-15",
+      "issue": 8,
+      "title": "World Leaders Gather at a Divided G20 Summit in Miami",
+      "region": "Global / Multilateral",
       "sources": [
-        "https://www.aljazeera.com/news/2026/6/22/us-partially-lifts-iran-oil-sanctions-amid-encouraging-talks",
-        "https://www.cbc.ca/news/world/united-states-iran-oil-sales-peace-deal-9.7244322",
-        "https://tribune.com.pk/story/2614666/us-eases-iran-oil-sanctions-with-60-day-waiver"
+        "https://www.rferl.org/a/trump-xi-putin-g20-miami-doral-ukraine-russia/33919251.html",
+        "https://www.washingtonpost.com/politics/2026/12/14/g-20-opening-marked-by-disagreements-over-ukraine-russia",
+        "https://www.abc.net.au/news/2026-12-15/g20-summit-leaders-split-on-trade-conflicts-ai/107503158"
       ]
     },
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Ukraine's Deep Strikes Meet Russia's Grinding Advance in the Donbas",
-      "region": "Eastern Europe",
+      "date": "2026-12-15",
+      "issue": 8,
+      "title": "Rival Claims Collide Over Tanker Blasts in the Strait of Hormuz",
+      "region": "Middle East / Gulf",
       "sources": [
-        "https://www.npr.org/2026/06/18/g-s1-128782/moscow-ukraine-drone-attack-russia-oil-refinery",
-        "https://www.foreignexchanges.news/p/world-roundup-june-23-2026",
-        "https://www.globalsecurity.org/military/world/war/russo-ukraine-2026-06.htm"
+        "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
+        "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639",
+        "https://oilprice.com/Energy/Energy-General/Oil-Markets-Shrug-Off-Renewed-Military-Escalation-in-the-Strait-of-Hormuz.html"
       ]
     },
     {
-      "date": "2026-06-24",
-      "issue": 1,
-      "title": "Sudan's Army Pushes Into Blue Nile as the War Widens Toward Ethiopia",
-      "region": "Africa / Global South",
+      "date": "2026-12-15",
+      "issue": 8,
+      "title": "Japan Bases Long Range Missiles in Hokkaido and Its Neighbors Object",
+      "region": "Indo-Pacific / Northeast Asia",
       "sources": [
-        "https://sudantribune.com/article/315409",
-        "https://www.aa.com.tr/en/africa/sudanese-army-says-it-repelled-rsf-attack-in-blue-nile-state/3823657",
-        "https://en.wikipedia.org/wiki/2026_Blue_Nile_campaign"
+        "https://www.scmp.com/week-asia/politics/article/3377749/japan-puts-long-range-missiles-hokkaido-russia-threatens-countermeasures",
+        "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261212/n-korea-criticizes-japans-deployment-of-long-range-missiles-in-hokkaido",
+        "https://english.alarabiya.net/News/world/2026/12/15/north-korea-says-resetting-nuclear-defense-posture-due-to-threats"
       ]
     }
-  ]
+  ],
+  "_notes": "Topics older than 30 days are dropped. Issue #1 (2026-06-24) topics removed this run. Note: the state counter was stale at issue #1, but the live publication's last published issue was #7 (2026-08-17), so this run continued the real sequence as issue #8."
 }
